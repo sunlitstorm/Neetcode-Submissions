@@ -1,19 +1,39 @@
 # NeetCode Solutions
 
-A structured collection of my coding interview practice solutions from NeetCode.io.
+A growing collection of my solutions to Data Structures and Algorithms problems from [NeetCode](https://neetcode.io/).
 
-This repository is automatically synced with NeetCode and contains my accepted (and/or submitted) solutions organized by topic and problem.
+This repository documents my progress in problem-solving, algorithmic thinking, and writing efficient code as I prepare for software engineering interviews.
+
+## Topics
+
+Problems are organized by their respective data structures and algorithmic topics.
+
+| Topic | Focus |
+|---|---|
+| Data Structures & Algorithms | Arrays, strings, hashing, searching, sorting, and other core DSA concepts |
+
+## Problem-Solving Approach
+
+For each problem, I aim to:
+- Understand the problem and identify relevant constraints.
+- Explore possible approaches before implementing a solution.
+- Analyze time and space complexity.
+- Improve solutions where more efficient approaches are possible.
+
+## Languages
+
+- Python
+- Java
+
+*Language usage may expand as I continue practicing.*
+
+## Goals
+
+- Build a stronger foundation in data structures and algorithms.
+- Recognize common problem-solving patterns.
+- Improve implementation efficiency and code quality.
+- Develop confidence with technical interview problems.
 
 ---
 
-## Overview
-
-NeetCode.io is a platform for preparing for technical interviews through curated algorithm and data structure problems.
-
-This repository serves as my personal archive of solutions, helping me track progress and revisit problem-solving patterns over time.
-
----
-
-## Repository Structure
-
-Solutions are organized by topic folder, then by problem name or ID:
+**Progress over perfection.** This repository is an ongoing record of what I'm learning and how I'm improving.
